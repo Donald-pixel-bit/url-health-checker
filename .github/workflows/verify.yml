@@ -1,0 +1,11 @@
+name: Verify URL Checker
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run checker assertion
+        run: python3 checker.py
